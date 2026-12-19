@@ -326,6 +326,7 @@ city,timestamp,aqi,pm25,pm10,no2,so2,co,o3,dew,temperature,humidity,wind
 " GM Office, Brajrajnagar, India",2026-12-19T03:00:00+05:30,18,109,68,0.1,7.5,,18.2,9.0,17.0,59.0,1.0
 " GM Office, Brajrajnagar, India",2026-12-19T07:00:00+05:30,149,149,87,0.1,7.4,,18.1,13.0,14.0,93.0,1.5
 " GM Office, Brajrajnagar, India",2026-12-19T12:00:00+05:30,80,80,53,3.7,7.3,,17.0,-2.0,24.0,17.0,1.0
+" GM Office, Brajrajnagar, India",2026-12-19T17:00:00+05:30,71,71,46,6.8,7.3,,17.2,6.5,16.5,52.0,0.5
 "Talcher Coalfields, Talcher, India",2026-05-21T19:00:00+05:30,79,69,79,9.2,4.4,10.5,2.6,23.8,34.6,23.616666666666664,2.793333333333333
 "Talcher Coalfields, Talcher, India",2026-05-21T19:00:00+05:30,80,24,80,9.4,4.4,10.3,2.2,23.8,34.6,28.290000000000003,2.2133333333333334
 "Talcher Coalfields, Talcher, India",2026-05-21T20:00:00+05:30,75,71,75,7.8,4.8,10.7,3.1,23.8,34.6,30.53,2.39
@@ -648,3 +649,4 @@ city,timestamp,aqi,pm25,pm10,no2,so2,co,o3,dew,temperature,humidity,wind
 "Talcher Coalfields, Talcher, India",2026-12-19T03:00:00+05:30,12,156,81,20.9,11.7,,8.6,20.0,21.6,90.6,
 "Talcher Coalfields, Talcher, India",2026-12-19T07:00:00+05:30,168,168,110,17.6,11.7,,8.9,20.0,21.6,90.6,
 "Talcher Coalfields, Talcher, India",2026-12-19T12:00:00+05:30,201,201,126,13.6,15.0,,9.0,16.3,19.6,81.3,
+"Talcher Coalfields, Talcher, India",2026-12-19T17:00:00+05:30,161,161,81,15.7,16.5,,9.3,18.8,22.0,82.1,
