@@ -1,0 +1,3 @@
+city,timestamp,aqi,pm25,pm10,no2,so2,co,o3,dew,temperature,humidity,wind
+"Talcher Coalfields, Talcher, India",2026-12-22T07:00:00+05:30,173,173,113,22.4,17.9,,11.0,11.6,14.8,81.2,1
+" GM Office, Brajrajnagar, India",2026-12-22T07:00:00+05:30,138,138,81,0.9,8.0,,19.1,17.0,17.0,100.0,2
